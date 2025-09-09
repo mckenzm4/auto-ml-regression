@@ -5,6 +5,8 @@ uploaded_file = st.file_uploader(
     "Upload Data", type=["csv", "xls", "xlsx"]
 )
 
+
+
 df = load_dataset(uploaded_file)
 
 st.write(df)
